@@ -1,0 +1,13 @@
+`adabindinggmpmpfr`_
+ It's binding for GMP and MPFR. It does not have MPC support.
+
+`GNU_Multiple_Precision`_
+ It's binding for GMP only. It does not have MPFR/MPC support.
+
+`GNATCOLL`_
+ GNAT Component Collection has ``GNATCOLL.GMP`` package.
+ It does not have MPFR/MPC support.
+
+.. _`adabindinggmpmpfr`: http://code.google.com/p/adabindinggmpmpfr/
+.. _`GNU_Multiple_Precision`: http://www.chiark.greenend.org.uk/~mroe/Ada/GMP/
+.. _`GNATCOLL`: http://libre.adacore.com/libre/tools/gnat-component-collection/
